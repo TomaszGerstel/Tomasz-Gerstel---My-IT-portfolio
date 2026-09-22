@@ -108,7 +108,7 @@ Rozwijana platforma edukacyjna umożliwiająca tworzenie oraz rozwiązywanie qui
 
 #### Linki
 
-* [Działająca aplikacja](https://quizmaster.thair.xyz)
+* [Działająca aplikacja](https://quizmaster.theair.xyz)
 * [Kod projektu](https://github.com/TomaszGerstel/QuizMaster.git)
 
 * * *
@@ -151,7 +151,7 @@ Aplikacja umożliwia jednoczesne przetwarzanie wielu obrazów poprzez operacje t
 
 #### Linki
 
-* [Działająca aplikacja](https://images.thair.xyz)
+* [Działająca aplikacja](https://images.theair.xyz)
 
 * * *
 
@@ -226,7 +226,7 @@ Projekt skupia się na zarządzaniu własną kolekcją, autoryzacji użytkownik�
 
 #### Linki
 
-* [Działająca Aplikacja](https://mybooks.thair.xyz/)
+* [Działająca Aplikacja](https://mybooks.theair.xyz/)
 * [Kod projektu](https://github.com/TomaszGerstel/MyBooks.git)
 
 * * *
@@ -286,8 +286,8 @@ Prosta gra logiczna, polegająca na przesuwaniu klocków w celu ułożenia ich w
 
 
 <br>
+
 # Więcej o mnie 
-<br>
 
 * Lata 2003 - 2008 studia: Edukacja Techniczno-Informatyczna na Uniwersytecie Zielonogórskim.
 

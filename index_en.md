@@ -108,7 +108,7 @@ A continuously developed educational platform enabling the creation and solving 
 
 #### Links
 
-* [Live application](https://quizmaster.thair.xyz)
+* [Live application](https://quizmaster.theair.xyz)
 * [Project code](https://github.com/TomaszGerstel/QuizMaster.git)
 
 * * *
@@ -151,7 +151,7 @@ The application enables simultaneous processing of multiple images using operati
 
 #### Links
 
-* [Live application](https://images.thair.xyz)
+* [Live application](https://images.theair.xyz)
 
 * * *
 
@@ -226,7 +226,7 @@ The project focuses on personal collection management, user authentication, and 
 
 #### Links
 
-* [Live application](https://mybooks.thair.xyz/)
+* [Live application](https://mybooks.theair.xyz/)
 * [Project code](https://github.com/TomaszGerstel/MyBooks.git)
 
 * * *
@@ -285,7 +285,7 @@ A simple logic game where blocks are moved to arrange them in the correct order.
 <br>
 
 # More About Me
-<br>
+
 
 * 2003–2008: studies in Technical and IT Education at the University of Zielona Góra.
 
