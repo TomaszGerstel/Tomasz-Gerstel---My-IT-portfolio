@@ -108,7 +108,7 @@ Rozwijana platforma edukacyjna umożliwiająca tworzenie oraz rozwiązywanie qui
 
 #### Linki
 
-* [Działająca aplikacja](https://quizmaster.tigerstel.xyz)
+* [Działająca aplikacja](https://quizmaster.thair.xyz)
 * [Kod projektu](https://github.com/TomaszGerstel/QuizMaster.git)
 
 * * *
@@ -151,7 +151,7 @@ Aplikacja umożliwia jednoczesne przetwarzanie wielu obrazów poprzez operacje t
 
 #### Linki
 
-* [Działająca aplikacja](https://images.tigerstel.xyz)
+* [Działająca aplikacja](https://images.thair.xyz)
 
 * * *
 
@@ -226,7 +226,7 @@ Projekt skupia się na zarządzaniu własną kolekcją, autoryzacji użytkownik�
 
 #### Linki
 
-* [Działająca Aplikacja](https://mybooks.tigerstel.xyz/)
+* [Działająca Aplikacja](https://mybooks.thair.xyz/)
 * [Kod projektu](https://github.com/TomaszGerstel/MyBooks.git)
 
 * * *
@@ -289,8 +289,6 @@ Prosta gra logiczna, polegająca na przesuwaniu klocków w celu ułożenia ich w
 # Więcej o mnie 
 <br>
 
-* Rocznik 1984, zamieszkały w Zielonej Górze.
-
 * Lata 2003 - 2008 studia: Edukacja Techniczno-Informatyczna na Uniwersytecie Zielonogórskim.
 
 * Wieloletnie doświadczenie w pracy na produkcji w charakterze nadzoru produkcji, ustawiania procesu i naprawy maszyn.
@@ -310,10 +308,7 @@ i rozbudową projektów głownie w językach Java i Python. Rzeczwisty zakres dz
 
 [`wróć`](#krtko-o-mnie)
 
-![MyImage](ja.jpg)
-
 ### Kontakt
 
 * gerstel.tomasz@gmail.com
-* [linkedin.com/in/tgerstel](https://linkedin.com/in/tgerstel)
 * [github.com](https://github.com/TomaszGerstel)
