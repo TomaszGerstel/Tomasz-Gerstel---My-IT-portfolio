@@ -155,6 +155,42 @@ The application enables simultaneous processing of multiple images using operati
 
 * * *
 
+## AI Outdoor Planner
+
+A web application created to simplify decision-making for outdoor activities. It allows users to check weather forecasts for any location (though this step is optional) and consult an AI assistant via chat regarding potential outdoor activities. The AI ​​tool can also independently retrieve weather information to inform the conversation.
+
+#### Technologies
+
+* **Java** using the **Spring** framework;
+* **Spring AI**, **Open AI**;
+* **JavaScript**;
+* **Spring WebFlux**;
+* **JUnit**, **Mockito**, **Wiremock**;
+
+<div class="project-image">
+  <img src="planner_01.jpeg" alt="AIOutdoorPlanner">
+</div>
+
+#### Features
+
+* check current weather conditions for a selected location, including hourly forecasts;
+* engage in a conversation with an AI assistant about potential outdoor activities;
+* the AI ​​assistant can autonomously fetch weather data—prompting the user for a location if necessary—or use default parameters (Warsaw, Poland);
+* conversation history is maintained within the server session;
+* the application integrates with the Open-Meteo API and the OpenAI API;
+* token usage for OpenAI API interactions is monitored and limited.
+
+#### Planned Development
+
+* integrate additional APIs to provide the AI ​​tool with information about the surrounding area and local tourist attractions;
+* implement a frontend framework, such as Angular.
+
+#### Links
+
+* [Live app](https://planner.theair.xyz)
+
+* * *
+
 ## J-Countant
 
 An application supporting financial management for small businesses. The system enables document tracking, transaction analysis, and automatic calculation of taxes and financial balances.
@@ -282,7 +318,7 @@ A simple logic game where blocks are moved to arrange them in the correct order.
 * [Download executable](https://s3-tiger-files-1.s3.us-east-1.amazonaws.com/number_puzzle1.0.exe)
 * [Source code](https://github.com/TomaszGerstel/number_puzzle.git)
 
-<br>
+* * *
 
 # More About Me
 

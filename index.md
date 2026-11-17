@@ -155,6 +155,42 @@ Aplikacja umożliwia jednoczesne przetwarzanie wielu obrazów poprzez operacje t
 
 * * *
 
+## AI Outdoor Planner
+
+Aplikacja webowa, która ma ułatwiać decyzje o podjęciu aktywności na zewnątrz. Umożliwiaja ona kontrolę prognozy pogody po wyszukaniu dowolnej miejscowości (co nie musi być koniecznym krokiem) i zasięgnięcie opinii AI na czacie na temat proponowanych aktywności. Narzędzie AI może też samo wyszukać informacji o pogodznie na potrzeby konwersacji.
+
+#### Technologie
+
+* **Java** z wykorzystaniem frameworka **Spring**;
+* **Spring AI**, **Open AI**;
+* **JavaScript**;
+* **Spring WebFlux**;
+* **JUnit**, **Mockito**, **Wiremock**;
+
+<div class="project-image">
+  <img src="planner_01.jpeg" alt="AIOutdoorPlanner">
+</div>
+
+#### Funkcjonalności
+
+* kontrola aktualnej pogody w wybranej miejscowości, jak i na kolejne godziny;
+* możliwość konwersacji z asystentem AI na temat opcji podjęcia aktywności;
+* asystent AI może sam wyszukać dane pogodowe i dopytać o miejscowość lub skorzystać z domyślnych parametrów (Warszawa, Polska);
+* konwersacja jest pamiętana w sesji serwera;
+* aplikacja korzysta z API Open Meteo oraz z API OpenAI;
+* tokeny w komunikacji z OpenAI są monitorowane i limitowane.
+
+#### Planowany rozwój
+
+* udostępnienie narzędziu AI kolejnych API z informacjami o okolicy i o atrakcjach turystycznych;
+* wykorzystanie framworka na frontendzie, jak Angular;
+
+#### Linki
+
+* [Działająca aplikacja](https://planner.theair.xyz)
+
+* * *
+
 ## J-Countant
 
 Aplikacja wspierająca zarządzanie finansami w małej działalności gospodarczej. System umożliwia ewidencję dokumentów, analizę transakcji oraz automatyczne wyliczanie podatków i bilansów finansowych.
@@ -283,9 +319,7 @@ Prosta gra logiczna, polegająca na przesuwaniu klocków w celu ułożenia ich w
 * [Plik exe do pobrania](https://s3-tiger-files-1.s3.us-east-1.amazonaws.com/number_puzzle1.0.exe)
 * [Kod narzędzia](https://github.com/TomaszGerstel/number_puzzle.git)
 
-
-
-<br>
+* * *
 
 # Więcej o mnie 
 
@@ -302,13 +336,16 @@ Prosta gra logiczna, polegająca na przesuwaniu klocków w celu ułożenia ich w
 * Luty 2023 - styczeń 2025 praca na stanowisku Junior Software Developer w firmie z branży finansowej. Obejmowane stanowisko posiadało profil Java, a w praktyce dotyczyło programowania także w języku Kotlin, oraz obejmowało też pracę 'frontendową' z frameworkiem Angular i kilkoma innymi technologiami. 
 
 * Czerwiec 2025: rozpoczęcie działalności godpodarczej (JDG) i realizacja zleceń związanych z tworzeniem, utrzymaniem 
-i rozbudową projektów głownie w językach Java i Python. Rzeczwisty zakres działania obejmuje: backend, frontend i deployment.
+i rozbudową projektów głownie w językach Java i Python. Rzeczywisty zakres działania obejmuje: backend, frontend i deployment.
 
 * Grudzień 2025: zaliczenie testu i zdobycie cenionego certyfikatu Oracle Certified Professional: Java SE 17 Developer.
 
 [`wróć`](#krtko-o-mnie)
 
+![MyImage](ja.jpg)
+
 ### Kontakt
 
 * gerstel.tomasz@gmail.com
 * [github.com](https://github.com/TomaszGerstel)
+* Tomasz Gerstel, ul. Kręta 5/12, Zielona Góra
