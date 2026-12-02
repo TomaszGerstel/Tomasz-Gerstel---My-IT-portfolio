@@ -188,6 +188,7 @@ Aplikacja webowa, która ma ułatwiać decyzje o podjęciu aktywności na zewną
 #### Linki
 
 * [Działająca aplikacja](https://planner.theair.xyz)
+* [Kod projektu](https://gitlab.com/gerstel.tomasz/ai-outdoor-planner)
 
 * * *
 
@@ -342,10 +343,9 @@ i rozbudową projektów głownie w językach Java i Python. Rzeczywisty zakres d
 
 [`wróć`](#krtko-o-mnie)
 
-![MyImage](ja.jpg)
-
 ### Kontakt
 
 * gerstel.tomasz@gmail.com
 * [github.com](https://github.com/TomaszGerstel)
-* Tomasz Gerstel, ul. Kręta 5/12, Zielona Góra
+* [gitlab.com](https://gitlab.com/gerstel.tomasz)
+* miejsce zamieszkania: Zielona Góra, Poland

@@ -188,6 +188,7 @@ A web application created to simplify decision-making for outdoor activities. It
 #### Links
 
 * [Live app](https://planner.theair.xyz)
+* [Project code](https://gitlab.com/gerstel.tomasz/ai-outdoor-planner)
 
 * * *
 
@@ -345,3 +346,5 @@ A simple logic game where blocks are moved to arrange them in the correct order.
 
 * gerstel.tomasz@gmail.com
 * [github.com](https://github.com/TomaszGerstel)
+* [gitlab.com](https://gitlab.com/gerstel.tomasz)
+* place of residence: Zielona Góra, Poland
